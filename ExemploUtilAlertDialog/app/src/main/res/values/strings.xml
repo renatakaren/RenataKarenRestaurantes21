@@ -1,8 +1,0 @@
-<resources>
-    <string name="app_name">Exemplo Util Alert Dialog</string>
-
-    <string name="label_aviso">Teste de Aviso</string>
-    <string name="label_confirmar">Teste de Confirmação</string>
-    <string name="label_resultado">Resultado do Clique</string>
-
-</resources>

@@ -8,7 +8,10 @@ app.use(bodyParser.urlencoded({extended : false}));
 app.use(bodyParser.json());
 
 const contatoDao = require('./rotas/contatoDao');
+const rotaCarro = require('./rotas/carroDao');
+
 app.use(URL_BASE + '/contato-dao',contatoDao);
+app.use('/api.concessionaria/carro-dao', rotaCarro);
 
 // rota default/welcome/inicial/padrão
 // http://localhost:3000/api.agenda

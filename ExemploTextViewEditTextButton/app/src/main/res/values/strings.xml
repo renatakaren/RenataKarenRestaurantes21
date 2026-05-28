@@ -1,9 +1,0 @@
-<resources>
-    <string name="app_name">Exemplo TextView EditText Button</string>
-
-    <string name="text_view_nome">Nome</string>
-    <string name="text_view_altura">Altura</string>
-    <string name="text_view_resultado">Resultado...</string>
-    <string name="button_ler_dados">Ler Dados</string>
-
-</resources>

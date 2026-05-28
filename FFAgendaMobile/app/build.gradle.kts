@@ -8,7 +8,7 @@ android {
 
     defaultConfig {
         applicationId = "com.professoraecio.ffagendamobile"
-        minSdk = 30
+        minSdk = 26
         targetSdk = 34
         versionCode = 1
         versionName = "1.0"
@@ -42,4 +42,3 @@ dependencies {
     implementation("com.squareup.okio:okio:3.4.0")
 
 }
-
